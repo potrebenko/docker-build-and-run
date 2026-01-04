@@ -1,0 +1,14 @@
+{
+    "composeFile": "docker-compose.yml",
+    "projectName": "test-application-services",
+    "repositoryPath": "path/to/repo/where/dockerfiles/are",
+    "projects": [
+        {
+            "name": "TestApplication",
+            "path": "TestApplication",
+            "imageName": "test-application",
+            "imageTag": "latest",
+            "dockerfile": "test-application.Dockerfile"
+        }
+    ]
+}
